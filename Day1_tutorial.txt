@@ -1,0 +1,36 @@
+git config --global --edi, this will shows us email id and name, which we have to edit
+
+i for insert, it will help us editing the email id and name
+
+Esc will save the edit give option to enter any action command
+
+git add . ----add the file to repository 
+
+
+git status --- shows the file which are present in repository in green color
+
+
+get commit -m"comments added here"     ------- to add comment to file which we are pushing to repository
+
+
+git push ------- will move the file to repository
+
+
+
+wq! - close the process
+
+
+
+
+Initially we have to link the new repository using the below command
+
+git clone https://github.com/Tarun1294/TarunRep.git
+
+
+
+later change the directory using
+cd repository name
+
+check for status of file in repository using
+git status
+
